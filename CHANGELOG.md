@@ -21,7 +21,7 @@
 ### Validation
 
 - 新增内容核对 MDN `Window.requestAnimationFrame`、web.dev《Animations: smoothness》《Optimize Interaction to Next Paint》、Chrome DevTools Performance 文档。
-- 按用户要求及时收敛，本版未重跑全量多场景对照评测；v2.0 的对照结果仍保存在 `evals/`。
+- 补做三场景小样本对照（高刷电竞看板、秒杀后端 NFR、工单选型预算/停止）与一个小脚本回归，详见 [evals/v2.1-results.md](evals/v2.1-results.md)。两版在已明确提示丝滑/验收的简报上整体打平（v2.0 天花板效应）；工单选型代理看到了预算机制并用于优先级，但自认超出起步调用数；v2.1 小脚本 73 行/2690 字节（v2.0 76 行/2734 字节），但残留了验证样例。v2.1 的相对优势未被本轮证实，待用无提示自然任务、平台级 token/调用遥测与真实高刷动画实测验证。
 
 ## [2.0.0] - 2026-12-31
 
